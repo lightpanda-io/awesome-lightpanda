@@ -63,8 +63,8 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [liamugong/dsh--web-fetch](https://github.com/liamugong/dsh--web-fetch) - Web-fetch provider for DeepSeek Harness that chains backends (direct HTTP, Jina Reader, fastCRW, Exa, Lightpanda and more) into a fallback order you can reorder.
 - [xhrdev/examples](https://github.com/xhrdev/examples) - Examples of solving live bot-protection challenges with xhr.dev, a self-hosted challenge solver. Some examples drive a Lightpanda binary downloaded at install.
 - [fisknils/osmotic-plugin-lightpanda](https://github.com/fisknils/osmotic-plugin-lightpanda) - Plugin for the osmotic scraper that renders pages in Lightpanda, so content built by JavaScript can be scraped without Chromium. Starts one shared Lightpanda process per run.
-- [Baimmmss/veilcrawl](https://github.com/Baimmmss/veilcrawl) - Local website crawler and MCP search tool for AI agents that redacts emails and secrets before returning snippets. Uses Lightpanda as its default headless browser over CDP.
-- [push-in/pam-crawl-browser](https://github.com/push-in/pam-crawl-browser) - PHP plugin that adds JavaScript rendering, screenshots and PDF to PAM Crawl. Uses Lightpanda when it is installed and falls back to Chrome over CDP for what Lightpanda lacks.
+- [Baimmmss/veilcrawl](https://github.com/Baimmmss/veilcrawl) - Crawls a website once, indexes it locally and lets AI agents search it over MCP, returning short snippets with emails and secrets redacted. Uses Lightpanda as its default headless browser over CDP.
+- [push-in/pam-crawl-browser](https://github.com/push-in/pam-crawl-browser) - Plugin for the PAM Crawl PHP web crawler that renders JavaScript-only pages and adds screenshots and PDF. Uses Lightpanda when it is installed and falls back to Chrome over CDP for what Lightpanda lacks.
 
 ## AI Agents and Automation
  
@@ -161,7 +161,6 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [Zwart04/omnix](https://github.com/Zwart04/omnix) - Lightweight Rust desktop workbench for worktrees and agent sessions with indexed agent history. Uses Lightpanda as the headless CDP engine for agents (`omnix browser fetch`).
 - [hardy-ayp/accounting-browser-pipeline](https://github.com/hardy-ayp/accounting-browser-pipeline) - Agent skill and Python pipeline that pulls financial reports from web ERP portals and reconciles them into SQL and spreadsheets. Uses Lightpanda over CDP for headless crawling.
 - [kink80/datovka-skill](https://github.com/kink80/datovka-skill) - Claude Code plugin for reading a Czech data box (datová schránka) through a bank-identity login. Downloads a pinned Lightpanda build and drives it with `lightpanda serve` and Puppeteer.
-- [obeli-sk/obelisknet-lightpanda](https://github.com/obeli-sk/obelisknet-lightpanda) - HTTP service that drives Lightpanda sessions with step batches, for Obelisk components that cannot speak CDP. Talks CDP to Lightpanda over a unix socket, with host allowlists and request interception.
 - [arrufat/telegram-agent](https://github.com/arrufat/telegram-agent) - Telegram bot that hands each message to `lightpanda agent` and relays the answer. `/watch` saves a run with `--save` and replays it with `lightpanda run`, with no model call.
 
 ## Language Bindings and Drivers
@@ -187,6 +186,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [cimon-bkr/lightpanda-termux](https://github.com/cimon-bkr/lightpanda-termux) - Installer that runs the official Lightpanda aarch64 build on Android through Termux's glibc-runner, with a pinned SHA-256 check and a `lightpanda-serve` CDP command.
 - [YZ-SI/lightpanda-windows-x64](https://github.com/YZ-SI/lightpanda-windows-x64) - Community port of Lightpanda 1.0.5 to native Windows x64, with a prebuilt ZIP release, CLI, CDP and MCP support, and the upstream test suite run on Windows.
 - [thuan2802826/lightpanda-windows](https://github.com/thuan2802826/lightpanda-windows) - Windows port of Lightpanda that builds its Zig source natively for x86_64-windows-gnu, with a GitHub Actions build and smoke test.
+- [obeli-sk/obelisknet-lightpanda](https://github.com/obeli-sk/obelisknet-lightpanda) - HTTP service that drives Lightpanda sessions with step batches, for Obelisk components that cannot speak CDP. Talks CDP to Lightpanda over a unix socket, with host allowlists and request interception.
 
 ## Resources
  
