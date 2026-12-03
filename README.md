@@ -63,6 +63,8 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [liamugong/dsh--web-fetch](https://github.com/liamugong/dsh--web-fetch) - Web-fetch provider for DeepSeek Harness that chains backends (direct HTTP, Jina Reader, fastCRW, Exa, Lightpanda and more) into a fallback order you can reorder.
 - [xhrdev/examples](https://github.com/xhrdev/examples) - Examples of solving live bot-protection challenges with xhr.dev, a self-hosted challenge solver. Some examples drive a Lightpanda binary downloaded at install.
 - [fisknils/osmotic-plugin-lightpanda](https://github.com/fisknils/osmotic-plugin-lightpanda) - Plugin for the osmotic scraper that renders pages in Lightpanda, so content built by JavaScript can be scraped without Chromium. Starts one shared Lightpanda process per run.
+- [Baimmmss/veilcrawl](https://github.com/Baimmmss/veilcrawl) - Crawls a website once, indexes it locally and lets AI agents search it over MCP, returning short snippets with emails and secrets redacted. Uses Lightpanda as its default headless browser over CDP.
+- [push-in/pam-crawl-browser](https://github.com/push-in/pam-crawl-browser) - Plugin for the PAM Crawl PHP web crawler that renders JavaScript-only pages and adds screenshots and PDF. Uses Lightpanda when it is installed and falls back to Chrome over CDP for what Lightpanda lacks.
 
 ## AI Agents and Automation
  
@@ -71,6 +73,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Vercel's browser automation CLI for AI agents. Supports Lightpanda as an engine via `--engine lightpanda` as a faster, lighter alternative to Chrome. Written in Rust.
 - [codeceptjs/CodeceptJS](https://github.com/codeceptjs/CodeceptJS) - End-to-end testing framework for Node.js. Ships a Lightpanda helper that starts `lightpanda serve` itself or attaches to a running instance.
 - [tester-army/e2e](https://github.com/tester-army/e2e) - End-to-end testing framework for web and mobile apps. The `@e2e-dev/lightpanda` provider starts one `lightpanda serve` per worker.
+- [bachdx2812/faster-e2e](https://github.com/bachdx2812/faster-e2e) - Playwright wrapper that queues and shares one browser across many AI coding agents on a machine. `FASTER_E2E_ENGINE=lightpanda` switches a suite to Lightpanda with no test changes.
 - [webcoyote/sandvault](https://github.com/webcoyote/sandvault) - Run AI agents isolated in a macOS user account and sandbox-exec, with sandboxed access to Lightpanda.
 - [ulpi-io/browse](https://github.com/ulpi-io/browse) - Browsing tool by ULPI for AI agent workflows, powered by Lightpanda.
 - [nextlevelbuilder/goclaw](https://github.com/nextlevelbuilder/goclaw) - OpenClaw rebuilt in Go with multi-tenant isolation and native concurrency. Ships a Lightpanda sidecar overlay for docker-compose, with Lightpanda-aware remote browser handling.
@@ -157,6 +160,8 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [mithmass89/wiraxplore](https://github.com/mithmass89/wiraxplore) - E2E testing harness that runs one spec suite on Lightpanda, Playwright or Puppeteer, with MCP tools and agent skills. `--engine lightpanda` drives Lightpanda over CDP for cheap smoke runs.
 - [Zwart04/omnix](https://github.com/Zwart04/omnix) - Lightweight Rust desktop workbench for worktrees and agent sessions with indexed agent history. Uses Lightpanda as the headless CDP engine for agents (`omnix browser fetch`).
 - [hardy-ayp/accounting-browser-pipeline](https://github.com/hardy-ayp/accounting-browser-pipeline) - Agent skill and Python pipeline that pulls financial reports from web ERP portals and reconciles them into SQL and spreadsheets. Uses Lightpanda over CDP for headless crawling.
+- [kink80/datovka-skill](https://github.com/kink80/datovka-skill) - Claude Code plugin for reading a Czech data box (datová schránka) through a bank-identity login. Downloads a pinned Lightpanda build and drives it with `lightpanda serve` and Puppeteer.
+- [arrufat/telegram-agent](https://github.com/arrufat/telegram-agent) - Telegram bot that hands each message to `lightpanda agent` and relays the answer. `/watch` saves a run with `--save` and replays it with `lightpanda run`, with no model call.
 
 ## Language Bindings and Drivers
  
@@ -180,6 +185,8 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [mattneel/lightpanda_ex](https://github.com/mattneel/lightpanda_ex) - Mix tasks to install and run Lightpanda from Elixir, modeled on the Phoenix `esbuild` package.
 - [cimon-bkr/lightpanda-termux](https://github.com/cimon-bkr/lightpanda-termux) - Installer that runs the official Lightpanda aarch64 build on Android through Termux's glibc-runner, with a pinned SHA-256 check and a `lightpanda-serve` CDP command.
 - [YZ-SI/lightpanda-windows-x64](https://github.com/YZ-SI/lightpanda-windows-x64) - Community port of Lightpanda 1.0.5 to native Windows x64, with a prebuilt ZIP release, CLI, CDP and MCP support, and the upstream test suite run on Windows.
+- [thuan2802826/lightpanda-windows](https://github.com/thuan2802826/lightpanda-windows) - Windows port of Lightpanda that builds its Zig source natively for x86_64-windows-gnu, with a GitHub Actions build and smoke test.
+- [obeli-sk/obelisknet-lightpanda](https://github.com/obeli-sk/obelisknet-lightpanda) - HTTP service that drives Lightpanda sessions with step batches, for Obelisk components that cannot speak CDP. Talks CDP to Lightpanda over a unix socket, with host allowlists and request interception.
 
 ## Resources
  
@@ -205,6 +212,8 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [test-aitest/lightpanda-bench](https://github.com/test-aitest/lightpanda-bench) - Benchmark of Lightpanda against headless Chrome on 26 real pages (memory, time and network), with the method and scripts to rerun it.
 - [talelboussetta/agent-browser-bench](https://github.com/talelboussetta/agent-browser-bench) - Benchmark of Playwright, Crawl4AI, Lightpanda 1.0.4 and agent-browser on a local test site, with a 1,000-navigation endurance run.
 - [cognitive-unload/headless-browsers-vs-chrome](https://github.com/cognitive-unload/headless-browsers-vs-chrome) - Reproduction kit benchmarking Chrome, Obscura, Moli and Lightpanda on one fixed Kan board script and a 100-run shop-page memory test.
+- [wolvever/browser-startup-lab](https://github.com/wolvever/browser-startup-lab) - Cold-start benchmark lab comparing Chrome for Testing, Chrome Headless Shell and Lightpanda through Puppeteer and agent-browser, with raw results and a cross-platform CI workflow.
+- [anuxlab/AI_native_Brower_Engines](https://github.com/anuxlab/AI_native_Brower_Engines) - Benchmark suite on GitHub Actions that runs lightweight AI-native browser engines, including Lightpanda over CDP, through a difficulty ladder and breaking-point ramps against Chromium.
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) - Lightpanda browser repo.
 - [Lightpanda Docs](https://github.com/lightpanda-io/docs) - Documentation.
 - [Lightpanda Demo](https://github.com/lightpanda-io/demo) - Demo repository with Puppeteer examples and benchmarks.
