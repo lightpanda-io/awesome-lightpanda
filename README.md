@@ -164,6 +164,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [kink80/datovka-skill](https://github.com/kink80/datovka-skill) - Claude Code plugin for reading a Czech data box (datová schránka) through a bank-identity login. Downloads a pinned Lightpanda build and drives it with `lightpanda serve` and Puppeteer.
 - [arrufat/telegram-agent](https://github.com/arrufat/telegram-agent) - Telegram bot that hands each message to `lightpanda agent` and relays the answer. `/watch` saves a run with `--save` and replays it with `lightpanda run`, with no model call.
 - [alialfredji/lightpanda-browser](https://github.com/alialfredji/lightpanda-browser) - Claude Code skill for headless browser automation with agent-browser. Picks Lightpanda as the default engine, detects and installs it, and falls back to Chrome when needed.
+- [qualixar/qualixar-browse](https://github.com/qualixar/qualixar-browse) - Python CLI that routes agent browsing across HTTP, Lightpanda for JavaScript pages, NotebookLM, Gemini Ultra and Chrome.
 
 ## Language Bindings and Drivers
  
