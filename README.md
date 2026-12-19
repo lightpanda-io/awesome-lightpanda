@@ -66,6 +66,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [Baimmmss/veilcrawl](https://github.com/Baimmmss/veilcrawl) - Crawls a website once, indexes it locally and lets AI agents search it over MCP, returning short snippets with emails and secrets redacted. Uses Lightpanda as its default headless browser over CDP.
 - [push-in/pam-crawl-browser](https://github.com/push-in/pam-crawl-browser) - Plugin for the PAM Crawl PHP web crawler that renders JavaScript-only pages and adds screenshots and PDF. Uses Lightpanda when it is installed and falls back to Chrome over CDP for what Lightpanda lacks.
 - [NiltonGarnica/web-data-engine](https://github.com/NiltonGarnica/web-data-engine) - Web data extraction engine for AI that keeps the raw page, cleans and dedups it, and builds reduced LLM context and datasets. Renders pages in Lightpanda over CDP.
+- [tsyibochen-crypto/lightpanda-fetch](https://github.com/tsyibochen-crypto/lightpanda-fetch) - Python CLI that fetches pages as Markdown or HTML in batches, with per-page timeouts and failure reporting. Wraps `lightpanda fetch --dump` with telemetry off by default.
 
 ## AI Agents and Automation
  
@@ -164,6 +165,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [kink80/datovka-skill](https://github.com/kink80/datovka-skill) - Claude Code plugin for reading a Czech data box (datová schránka) through a bank-identity login. Downloads a pinned Lightpanda build and drives it with `lightpanda serve` and Puppeteer.
 - [arrufat/telegram-agent](https://github.com/arrufat/telegram-agent) - Telegram bot that hands each message to `lightpanda agent` and relays the answer. `/watch` saves a run with `--save` and replays it with `lightpanda run`, with no model call.
 - [alialfredji/lightpanda-browser](https://github.com/alialfredji/lightpanda-browser) - Claude Code skill for headless browser automation with agent-browser. Picks Lightpanda as the default engine, detects and installs it, and falls back to Chrome when needed.
+- [qualixar/qualixar-browse](https://github.com/qualixar/qualixar-browse) - Python CLI that routes agent browsing across HTTP, Lightpanda for JavaScript pages, NotebookLM, Gemini Ultra and Chrome.
 
 ## Language Bindings and Drivers
  
@@ -189,6 +191,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [YZ-SI/lightpanda-windows-x64](https://github.com/YZ-SI/lightpanda-windows-x64) - Community port of Lightpanda 1.0.5 to native Windows x64, with a prebuilt ZIP release, CLI, CDP and MCP support, and the upstream test suite run on Windows.
 - [thuan2802826/lightpanda-windows](https://github.com/thuan2802826/lightpanda-windows) - Windows port of Lightpanda that builds its Zig source natively for x86_64-windows-gnu, with a GitHub Actions build and smoke test.
 - [obeli-sk/obelisknet-lightpanda](https://github.com/obeli-sk/obelisknet-lightpanda) - HTTP service that drives Lightpanda sessions with step batches, for Obelisk components that cannot speak CDP. Talks CDP to Lightpanda over a unix socket, with host allowlists and request interception.
+- [wingyplus/wallaby_lightpanda](https://github.com/wingyplus/wallaby_lightpanda) - Wallaby driver for Elixir browser tests. Starts `lightpanda serve` and drives it over CDP, with a `mix lightpanda.install` task to download the binary.
 
 ## Resources
  
@@ -216,6 +219,8 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [cognitive-unload/headless-browsers-vs-chrome](https://github.com/cognitive-unload/headless-browsers-vs-chrome) - Reproduction kit benchmarking Chrome, Obscura, Moli and Lightpanda on one fixed Kan board script and a 100-run shop-page memory test.
 - [wolvever/browser-startup-lab](https://github.com/wolvever/browser-startup-lab) - Cold-start benchmark lab comparing Chrome for Testing, Chrome Headless Shell and Lightpanda through Puppeteer and agent-browser, with raw results and a cross-platform CI workflow.
 - [anuxlab/AI_native_Brower_Engines](https://github.com/anuxlab/AI_native_Brower_Engines) - Benchmark suite on GitHub Actions that runs lightweight AI-native browser engines, including Lightpanda over CDP, through a difficulty ladder and breaking-point ramps against Chromium.
+- [hajeesam/chrome-ringan](https://github.com/hajeesam/chrome-ringan) - Node.js benchmark comparing the idle and peak memory, cold fetch and CDP startup of Lightpanda, chrome-headless-shell and Chrome with "light" flags.
+- [BeLazy167/browser-benchmark](https://github.com/BeLazy167/browser-benchmark) - Benchmark of browser tools for coding agents on seven tasks on a local test site, with scripted and model-driven runs. Runs Lightpanda as an engine through agent-browser.
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) - Lightpanda browser repo.
 - [Lightpanda Docs](https://github.com/lightpanda-io/docs) - Documentation.
 - [Lightpanda Demo](https://github.com/lightpanda-io/demo) - Demo repository with Puppeteer examples and benchmarks.
