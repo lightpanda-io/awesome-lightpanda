@@ -66,6 +66,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [Baimmmss/veilcrawl](https://github.com/Baimmmss/veilcrawl) - Crawls a website once, indexes it locally and lets AI agents search it over MCP, returning short snippets with emails and secrets redacted. Uses Lightpanda as its default headless browser over CDP.
 - [push-in/pam-crawl-browser](https://github.com/push-in/pam-crawl-browser) - Plugin for the PAM Crawl PHP web crawler that renders JavaScript-only pages and adds screenshots and PDF. Uses Lightpanda when it is installed and falls back to Chrome over CDP for what Lightpanda lacks.
 - [NiltonGarnica/web-data-engine](https://github.com/NiltonGarnica/web-data-engine) - Web data extraction engine for AI that keeps the raw page, cleans and dedups it, and builds reduced LLM context and datasets. Renders pages in Lightpanda over CDP.
+- [tsyibochen-crypto/lightpanda-fetch](https://github.com/tsyibochen-crypto/lightpanda-fetch) - Python CLI that fetches pages as Markdown or HTML in batches, with per-page timeouts and failure reporting. Wraps `lightpanda fetch --dump` with telemetry off by default.
 
 ## AI Agents and Automation
  
@@ -219,6 +220,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [wolvever/browser-startup-lab](https://github.com/wolvever/browser-startup-lab) - Cold-start benchmark lab comparing Chrome for Testing, Chrome Headless Shell and Lightpanda through Puppeteer and agent-browser, with raw results and a cross-platform CI workflow.
 - [anuxlab/AI_native_Brower_Engines](https://github.com/anuxlab/AI_native_Brower_Engines) - Benchmark suite on GitHub Actions that runs lightweight AI-native browser engines, including Lightpanda over CDP, through a difficulty ladder and breaking-point ramps against Chromium.
 - [hajeesam/chrome-ringan](https://github.com/hajeesam/chrome-ringan) - Node.js benchmark comparing the idle and peak memory, cold fetch and CDP startup of Lightpanda, chrome-headless-shell and Chrome with "light" flags.
+- [BeLazy167/browser-benchmark](https://github.com/BeLazy167/browser-benchmark) - Benchmark of browser tools for coding agents on seven tasks on a local test site, with scripted and model-driven runs. Runs Lightpanda as an engine through agent-browser.
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) - Lightpanda browser repo.
 - [Lightpanda Docs](https://github.com/lightpanda-io/docs) - Documentation.
 - [Lightpanda Demo](https://github.com/lightpanda-io/demo) - Demo repository with Puppeteer examples and benchmarks.
