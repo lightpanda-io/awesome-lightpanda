@@ -192,6 +192,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [thuan2802826/lightpanda-windows](https://github.com/thuan2802826/lightpanda-windows) - Windows port of Lightpanda that builds its Zig source natively for x86_64-windows-gnu, with a GitHub Actions build and smoke test.
 - [obeli-sk/obelisknet-lightpanda](https://github.com/obeli-sk/obelisknet-lightpanda) - HTTP service that drives Lightpanda sessions with step batches, for Obelisk components that cannot speak CDP. Talks CDP to Lightpanda over a unix socket, with host allowlists and request interception.
 - [wingyplus/wallaby_lightpanda](https://github.com/wingyplus/wallaby_lightpanda) - Wallaby driver for Elixir browser tests. Starts `lightpanda serve` and drives it over CDP, with a `mix lightpanda.install` task to download the binary.
+- [shawnbaek/swiftheadlessbrowser](https://github.com/shawnbaek/swiftheadlessbrowser) - Swift package for macOS and Linux that opens a URL with Lightpanda and parses the rendered HTML with SwiftSoup selectors. Downloads Lightpanda on first run and calls `lightpanda fetch --dump html`.
 
 ## Resources
  
