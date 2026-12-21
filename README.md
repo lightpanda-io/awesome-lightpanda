@@ -166,6 +166,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [arrufat/telegram-agent](https://github.com/arrufat/telegram-agent) - Telegram bot that hands each message to `lightpanda agent` and relays the answer. `/watch` saves a run with `--save` and replays it with `lightpanda run`, with no model call.
 - [alialfredji/lightpanda-browser](https://github.com/alialfredji/lightpanda-browser) - Claude Code skill for headless browser automation with agent-browser. Picks Lightpanda as the default engine, detects and installs it, and falls back to Chrome when needed.
 - [qualixar/qualixar-browse](https://github.com/qualixar/qualixar-browse) - Python CLI that routes agent browsing across HTTP, Lightpanda for JavaScript pages, NotebookLM, Gemini Ultra and Chrome.
+- [SoraDimichi/searching-web-with-lightpanda](https://github.com/SoraDimichi/searching-web-with-lightpanda) - Agent skill for web research: finds pages with the agent's own web search, opens them with the `markdown` tool of the Lightpanda MCP server, and reads GitHub with `gh`.
 
 ## Language Bindings and Drivers
  
