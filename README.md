@@ -168,6 +168,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [qualixar/qualixar-browse](https://github.com/qualixar/qualixar-browse) - Python CLI that routes agent browsing across HTTP, Lightpanda for JavaScript pages, NotebookLM, Gemini Ultra and Chrome.
 - [SoraDimichi/searching-web-with-lightpanda](https://github.com/SoraDimichi/searching-web-with-lightpanda) - Agent skill for web research: finds pages with the agent's own web search, opens them with the `markdown` tool of the Lightpanda MCP server, and reads GitHub with `gh`.
 - [atul9211/jarvis-fast-browser](https://github.com/atul9211/jarvis-fast-browser) - Shell wrapper for AI agents that pairs the agent-browser CLI with Lightpanda. Starts `lightpanda serve` on 127.0.0.1:9222 when needed and keeps a session open between commands.
+- [4fuu/lpx](https://github.com/4fuu/lpx) - Terminal browser CLI for coding agents with named sessions, page snapshots and local article extraction. Runs Lightpanda, installed through the `@lightpanda/browser` npm package.
 
 ## Language Bindings and Drivers
  
