@@ -169,6 +169,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [SoraDimichi/searching-web-with-lightpanda](https://github.com/SoraDimichi/searching-web-with-lightpanda) - Agent skill for web research: finds pages with the agent's own web search, opens them with the `markdown` tool of the Lightpanda MCP server, and reads GitHub with `gh`.
 - [atul9211/jarvis-fast-browser](https://github.com/atul9211/jarvis-fast-browser) - Shell wrapper for AI agents that pairs the agent-browser CLI with Lightpanda. Starts `lightpanda serve` on 127.0.0.1:9222 when needed and keeps a session open between commands.
 - [4fuu/lpx](https://github.com/4fuu/lpx) - Terminal browser CLI for coding agents with named sessions, page snapshots and local article extraction. Runs Lightpanda, installed through the `@lightpanda/browser` npm package.
+- [DuanZGit/duanz-browser](https://github.com/DuanZGit/duanz-browser) - Unified browser CLI for coding agents. Keeps `lightpanda serve` running for page reads and falls back to headless Chrome through a Playwright worker when a page blocks or returns nothing.
 
 ## Language Bindings and Drivers
  
@@ -225,6 +226,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [anuxlab/AI_native_Brower_Engines](https://github.com/anuxlab/AI_native_Brower_Engines) - Benchmark suite on GitHub Actions that runs lightweight AI-native browser engines, including Lightpanda over CDP, through a difficulty ladder and breaking-point ramps against Chromium.
 - [hajeesam/chrome-ringan](https://github.com/hajeesam/chrome-ringan) - Node.js benchmark comparing the idle and peak memory, cold fetch and CDP startup of Lightpanda, chrome-headless-shell and Chrome with "light" flags.
 - [BeLazy167/browser-benchmark](https://github.com/BeLazy167/browser-benchmark) - Benchmark of browser tools for coding agents on seven tasks on a local test site, with scripted and model-driven runs. Runs Lightpanda as an engine through agent-browser.
+- [wvw-labs/localAI](https://github.com/wvw-labs/localAI) - German tutorial for a local AI stack in Docker on llama.cpp with GPU acceleration. Lightpanda is installed in the llama image and offered to the model as an MCP tool through `lightpanda mcp`.
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) - Lightpanda browser repo.
 - [Lightpanda Docs](https://github.com/lightpanda-io/docs) - Documentation.
 - [Lightpanda Demo](https://github.com/lightpanda-io/demo) - Demo repository with Puppeteer examples and benchmarks.
