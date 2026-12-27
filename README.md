@@ -67,6 +67,9 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [push-in/pam-crawl-browser](https://github.com/push-in/pam-crawl-browser) - Plugin for the PAM Crawl PHP web crawler that renders JavaScript-only pages and adds screenshots and PDF. Uses Lightpanda when it is installed and falls back to Chrome over CDP for what Lightpanda lacks.
 - [NiltonGarnica/web-data-engine](https://github.com/NiltonGarnica/web-data-engine) - Web data extraction engine for AI that keeps the raw page, cleans and dedups it, and builds reduced LLM context and datasets. Renders pages in Lightpanda over CDP.
 - [tsyibochen-crypto/lightpanda-fetch](https://github.com/tsyibochen-crypto/lightpanda-fetch) - Python CLI that fetches pages as Markdown or HTML in batches, with per-page timeouts and failure reporting. Wraps `lightpanda fetch --dump` with telemetry off by default.
+- [ranjancse26/lightpanda-kasaro-api](https://github.com/ranjancse26/lightpanda-kasaro-api) - FastAPI scraping service that returns pages as Markdown, HTML or JSON. Drives a local `lightpanda serve` CDP server through Playwright, with outbound traffic sent through a proxy via `--http-proxy`.
+- [andriykohut/outages-fetcher](https://github.com/andriykohut/outages-fetcher) - Go service that reads Ukrainian power outage schedules and serves them as JSON files. Loads the pages through a Lightpanda container over CDP, with plain HTTP and Chrome as other strategies.
+- [lesterppo/gi-guideline-fetch](https://github.com/lesterppo/gi-guideline-fetch) - Python CLI that fetches full-text gastroenterology and hepatology guidelines through society APIs and Europe PMC. Uses the Lightpanda binary as its last-resort headless browser leg.
 
 ## AI Agents and Automation
  
@@ -170,6 +173,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [atul9211/jarvis-fast-browser](https://github.com/atul9211/jarvis-fast-browser) - Shell wrapper for AI agents that pairs the agent-browser CLI with Lightpanda. Starts `lightpanda serve` on 127.0.0.1:9222 when needed and keeps a session open between commands.
 - [4fuu/lpx](https://github.com/4fuu/lpx) - Terminal browser CLI for coding agents with named sessions, page snapshots and local article extraction. Runs Lightpanda, installed through the `@lightpanda/browser` npm package.
 - [DuanZGit/duanz-browser](https://github.com/DuanZGit/duanz-browser) - Unified browser CLI for coding agents. Keeps `lightpanda serve` running for page reads and falls back to headless Chrome through a Playwright worker when a page blocks or returns nothing.
+- [kaung-minkhant/dsh-browser-use-lightpanda](https://github.com/kaung-minkhant/dsh-browser-use-lightpanda) - Browser-use plugin for DSH agents. Attaches playwright-core over CDP to a self-hosted Lightpanda instance, with one connection and page per agent session.
 
 ## Language Bindings and Drivers
  
@@ -227,6 +231,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [hajeesam/chrome-ringan](https://github.com/hajeesam/chrome-ringan) - Node.js benchmark comparing the idle and peak memory, cold fetch and CDP startup of Lightpanda, chrome-headless-shell and Chrome with "light" flags.
 - [BeLazy167/browser-benchmark](https://github.com/BeLazy167/browser-benchmark) - Benchmark of browser tools for coding agents on seven tasks on a local test site, with scripted and model-driven runs. Runs Lightpanda as an engine through agent-browser.
 - [wvw-labs/localAI](https://github.com/wvw-labs/localAI) - German tutorial for a local AI stack in Docker on llama.cpp with GPU acceleration. Lightpanda is installed in the llama image and offered to the model as an MCP tool through `lightpanda mcp`.
+- [MaTriXy/browser-benchmarks](https://github.com/MaTriXy/browser-benchmarks) - Benchmark of Lightpanda 1.0.11, Blood Browser and Chromium on 15 live sites, a 933-page crawl and shopping automation, with raw records and scripts to rerun it.
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) - Lightpanda browser repo.
 - [Lightpanda Docs](https://github.com/lightpanda-io/docs) - Documentation.
 - [Lightpanda Demo](https://github.com/lightpanda-io/demo) - Demo repository with Puppeteer examples and benchmarks.
