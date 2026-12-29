@@ -232,6 +232,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [BeLazy167/browser-benchmark](https://github.com/BeLazy167/browser-benchmark) - Benchmark of browser tools for coding agents on seven tasks on a local test site, with scripted and model-driven runs. Runs Lightpanda as an engine through agent-browser.
 - [wvw-labs/localAI](https://github.com/wvw-labs/localAI) - German tutorial for a local AI stack in Docker on llama.cpp with GPU acceleration. Lightpanda is installed in the llama image and offered to the model as an MCP tool through `lightpanda mcp`.
 - [MaTriXy/browser-benchmarks](https://github.com/MaTriXy/browser-benchmarks) - Benchmark of Lightpanda 1.0.11, Blood Browser and Chromium on 15 live sites, a 933-page crawl and shopping automation, with raw records and scripts to rerun it.
+- [gainflow-ai/real-web-browser-benchmark](https://github.com/gainflow-ai/real-web-browser-benchmark) - Benchmark of Lightpanda, Blood Browser, Chrome Headless Shell, Camoufox and plain HTTP on 30 live public pages, with scripts and raw results.
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) - Lightpanda browser repo.
 - [Lightpanda Docs](https://github.com/lightpanda-io/docs) - Documentation.
 - [Lightpanda Demo](https://github.com/lightpanda-io/demo) - Demo repository with Puppeteer examples and benchmarks.
