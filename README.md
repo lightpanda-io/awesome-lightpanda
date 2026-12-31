@@ -133,6 +133,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [profullstack/x402-client](https://github.com/profullstack/x402-client) - Client for x402 web payments, with adapters for Lightpanda over CDP and its CLI.
 - [sscode/browserlab](https://github.com/sscode/browserlab) - Correctness and regression test suite for browser automation across Chrome and Lightpanda.
 - [florianilch/lightpanda-gateway](https://github.com/florianilch/lightpanda-gateway) - Gateway for running agent and scripted Lightpanda workloads on private infrastructure, with process lifecycle and concurrency control.
+- [barrionuevo-agustin/pandagang](https://github.com/barrionuevo-agustin/pandagang) - Rust gateway for self-hosting Lightpanda sessions. Exposes a CDP WebSocket for Playwright and runs one Lightpanda process per session, with queueing and proxy profiles.
 - [andrey-usa/navigera](https://github.com/andrey-usa/navigera) - Rust CLI and MCP server that lets agents drive a browser, with Lightpanda as an experimental engine (`--engine lightpanda`).
 - [mcc0nnell/lightpanda-agent-bridge](https://github.com/mcc0nnell/lightpanda-agent-bridge) - Local MCP stdio bridge for Lightpanda over Unix-domain CDP WebSockets.
 - [YekaiY/lightpanda-skill](https://github.com/YekaiY/lightpanda-skill) - Agent skill that teaches AI agents to drive Lightpanda, installable with npx.
@@ -174,6 +175,9 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [4fuu/lpx](https://github.com/4fuu/lpx) - Terminal browser CLI for coding agents with named sessions, page snapshots and local article extraction. Runs Lightpanda, installed through the `@lightpanda/browser` npm package.
 - [DuanZGit/duanz-browser](https://github.com/DuanZGit/duanz-browser) - Unified browser CLI for coding agents. Keeps `lightpanda serve` running for page reads and falls back to headless Chrome through a Playwright worker when a page blocks or returns nothing.
 - [kaung-minkhant/dsh-browser-use-lightpanda](https://github.com/kaung-minkhant/dsh-browser-use-lightpanda) - Browser-use plugin for DSH agents. Attaches playwright-core over CDP to a self-hosted Lightpanda instance, with one connection and page per agent session.
+- [blossomstack/browserd](https://github.com/blossomstack/browserd) - Rust browser-use daemon for AI agents with an origin-bound secret and TOTP broker. Escalates from plain HTTP to Lightpanda over CDP when a page needs JavaScript.
+- [Danadev25L/pacenote](https://github.com/Danadev25L/pacenote) - MCP server, CLI and JavaScript library that lets AI agents navigate websites through short notes and remembers the way. Runs on Lightpanda, with Chrome as fallback.
+- [Danadev25L/unsnag](https://github.com/Danadev25L/unsnag) - Tool where AI visitors try real tasks on a website and fix what blocks them with ARIA names and states. Runs its visitors in Lightpanda by default.
 
 ## Language Bindings and Drivers
  
