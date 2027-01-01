@@ -178,6 +178,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [blossomstack/browserd](https://github.com/blossomstack/browserd) - Rust browser-use daemon for AI agents with an origin-bound secret and TOTP broker. Escalates from plain HTTP to Lightpanda over CDP when a page needs JavaScript.
 - [Danadev25L/pacenote](https://github.com/Danadev25L/pacenote) - MCP server, CLI and JavaScript library that lets AI agents navigate websites through short notes and remembers the way. Runs on Lightpanda, with Chrome as fallback.
 - [Danadev25L/unsnag](https://github.com/Danadev25L/unsnag) - Tool where AI visitors try real tasks on a website and fix what blocks them with ARIA names and states. Runs its visitors in Lightpanda by default.
+- [Danadev25L/crowfly](https://github.com/Danadev25L/crowfly) - MCP server, CLI and Rust library that answers one question with the exact control on a website and the way to it. Looks ahead through links and menus in Lightpanda, with Chrome as fallback.
 
 ## Language Bindings and Drivers
  
@@ -205,6 +206,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [obeli-sk/obelisknet-lightpanda](https://github.com/obeli-sk/obelisknet-lightpanda) - HTTP service that drives Lightpanda sessions with step batches, for Obelisk components that cannot speak CDP. Talks CDP to Lightpanda over a unix socket, with host allowlists and request interception.
 - [wingyplus/wallaby_lightpanda](https://github.com/wingyplus/wallaby_lightpanda) - Wallaby driver for Elixir browser tests. Starts `lightpanda serve` and drives it over CDP, with a `mix lightpanda.install` task to download the binary.
 - [shawnbaek/swiftheadlessbrowser](https://github.com/shawnbaek/swiftheadlessbrowser) - Swift package for macOS and Linux that opens a URL with Lightpanda and parses the rendered HTML with SwiftSoup selectors. Downloads Lightpanda on first run and calls `lightpanda fetch --dump html`.
+- [MinatoAka/v-panda](https://github.com/MinatoAka/v-panda) - Puppeteer-style browser automation library for the V language. Drives Lightpanda over CDP and downloads a pinned, checksum-verified Lightpanda release on first launch.
 
 ## Resources
  
