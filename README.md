@@ -179,6 +179,7 @@ A curated list of cool things people are building with [Lightpanda](https://gith
 - [Danadev25L/pacenote](https://github.com/Danadev25L/pacenote) - MCP server, CLI and JavaScript library that lets AI agents navigate websites through short notes and remembers the way. Runs on Lightpanda, with Chrome as fallback.
 - [Danadev25L/unsnag](https://github.com/Danadev25L/unsnag) - Tool where AI visitors try real tasks on a website and fix what blocks them with ARIA names and states. Runs its visitors in Lightpanda by default.
 - [Danadev25L/crowfly](https://github.com/Danadev25L/crowfly) - MCP server, CLI and Rust library that answers one question with the exact control on a website and the way to it. Looks ahead through links and menus in Lightpanda, with Chrome as fallback.
+- [Fogerqwak/leggero](https://github.com/Fogerqwak/leggero) - Local MCP browser for AI agents that keeps the user's signed-in accounts. Reads most pages with Lightpanda over CDP and switches to Chromium headless shell when a page needs it.
 
 ## Language Bindings and Drivers
  
